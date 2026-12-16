@@ -65,6 +65,12 @@ button {
   border-top: 1px solid var(--line);
 }
 
+/* INVARIANT: the display rule above beats the hidden attribute. Without
+   this, Place score shows before there is a picture (seen 2026-12-16). */
+button[hidden] {
+  display: none;
+}
+
 button:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: -3px;

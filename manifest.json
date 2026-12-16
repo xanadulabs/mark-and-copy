@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Mark and Copy",
-  "version": "1.4.6",
+  "version": "1.5.0",
   "description": "Select part of the screen, mark it, and copy the picture.",
   "browser_specific_settings": {
     "gecko": {
@@ -29,8 +29,11 @@
     "96": "icons/96.png"
   },
   "background": {
+    "service_worker": "background.js",
     "scripts": [
       "background.js"
     ]
-  }
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqfrDpdma/XpaTLr0hGOakwj+nAQdXMSvmuOQNdZ9Rwg7A2h0WISGDInLBtTtdG2Poh6hpQRPO2X5ICbwM8FXG+YCvlo8Gy9nwju8zCXIjvi0uaz+RShXiliJSXBBOCqTqS1rkG4OUI3/6gmZYsdqrFztc2f2c9UMiyGks74+969Ozkp1p6Dg0JoiYKPeJw0EDb5m9eGSgTRhtP/qi6XoA8WvV7IGL2TiCg6PUp9kRjztGj95GDYUkrM/9c6d+FoSzkvtQUcXpxkqd0Jd8MsUNV2/FtLWxQ0CO+N/Sr1qz5Ep2gMwc9PSU0ZbdNi4rvURv9yWNnjWPcTcocuEdfAm4QIDAQAB",
+  "minimum_chrome_version": "148"
 }
